@@ -355,7 +355,7 @@ const CMS_DATA = {
       "photos": [
         "images/people/37/1796260333116-1153_1796182464.jpeg"
       ],
-      "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
+      "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00pm to 4:00 AM",
       "available": [
         "today",
         "tomorrow"
