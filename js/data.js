@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-03",
+  "scheduleDate": "2026-12-05",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -112,10 +112,7 @@ const CMS_DATA = {
         "images/people/11/1791620681285-261.jpeg"
       ],
       "description": "Celine's current venue profile lists her as 24 years old and Filipino , with a listed height of 163 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.\n7pm – 11pm",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 12,
@@ -215,10 +212,7 @@ const CMS_DATA = {
         "images/people/22/1792687909688-476.jpeg"
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 23,
@@ -280,10 +274,7 @@ const CMS_DATA = {
         "images/people/30/1792999418224-532.jpeg"
       ],
       "description": "Kiana current  profile lists her as 24 years old and Australian and dress size 8. Reception keeps these details current and can answer practical questions about your visit.\n 8pm – 4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 31,
@@ -355,7 +346,7 @@ const CMS_DATA = {
       "photos": [
         "images/people/37/1796260333116-1153_1796182464.jpeg"
       ],
-      "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00pm to 4:00 AM",
+      "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
       "available": [
         "today",
         "tomorrow"
@@ -395,7 +386,10 @@ const CMS_DATA = {
         "images/people/40/1794621453550-868.jpeg"
       ],
       "description": "New Chinese Amy ！！！\n Amy 27year 155cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 9.30pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 41,
@@ -431,10 +425,7 @@ const CMS_DATA = {
         "images/people/43/1794991353551-988.jpeg"
       ],
       "description": "Rate: 30min - $220 45min - $300 1 hour - $350",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 44,
@@ -461,10 +452,7 @@ const CMS_DATA = {
         "images/people/45/1795048883653-1012.jpeg"
       ],
       "description": "30min - $220 45min - $300 60min - $350",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 46,
@@ -488,10 +476,7 @@ const CMS_DATA = {
         "images/people/47/1795049018108-1011.jpeg"
       ],
       "description": "30min - $200 45min - $280 60min - $330",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 48,
