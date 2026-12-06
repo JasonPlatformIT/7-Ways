@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-06",
+  "scheduleDate": "2026-12-07",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -135,9 +135,10 @@ const CMS_DATA = {
       "photos": [
         "images/people/13/1795764894020-1127.jpeg"
       ],
-      "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 6pm – 4am",
+      "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -211,7 +212,10 @@ const CMS_DATA = {
         "images/people/22/1792687909688-476.jpeg"
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 23,
@@ -285,7 +289,10 @@ const CMS_DATA = {
         "images/people/31/1793590192072-584.jpeg"
       ],
       "description": "New Chinese A girl！！！\nLynn 25year 160cm D cup  very sexy girl， highly recommend！！！\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 4pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 32,
@@ -310,7 +317,10 @@ const CMS_DATA = {
         "images/people/33/1793900413795-666.jpeg"
       ],
       "description": "New Chinese A girl！！！Can do spring discount 145 dollar for 30mins！\n Barbie 28year 165cm 60 kg She‘s currently a postgraduate student at a music conservatoy！\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 5pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 34,
@@ -325,18 +335,6 @@ const CMS_DATA = {
       "available": []
     },
     {
-      "id": 36,
-      "name": "Rosie",
-      "slug": "rosie",
-      "nationality": "Vietnamese",
-      "photo": "images/people/36/1794217272865-754.jpeg",
-      "photos": [
-        "images/people/36/1794217272865-754.jpeg"
-      ],
-      "description": "New Vietnamese A girl！！！student !!!\n Rosie 22 year 165cm D cup  very sexy girl !!!\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
-      "available": []
-    },
-    {
       "id": 37,
       "name": "Abby",
       "slug": "abby",
@@ -347,9 +345,21 @@ const CMS_DATA = {
       ],
       "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
       "available": [
-        "tomorrow",
-        "today"
+        "today",
+        "tomorrow"
       ]
+    },
+    {
+      "id": 36,
+      "name": "Rosie",
+      "slug": "rosie",
+      "nationality": "Vietnamese",
+      "photo": "images/people/36/1794217272865-754.jpeg",
+      "photos": [
+        "images/people/36/1794217272865-754.jpeg"
+      ],
+      "description": "New Vietnamese A girl！！！student !!!\n Rosie 22 year 165cm D cup  very sexy girl !!!\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
+      "available": []
     },
     {
       "id": 38,
@@ -385,9 +395,7 @@ const CMS_DATA = {
         "images/people/40/1794621453550-868.jpeg"
       ],
       "description": "New Chinese Amy ！！！\n Amy 27year 155cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 9.30pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 41,
@@ -399,9 +407,7 @@ const CMS_DATA = {
         "images/people/41/1794833359424-911.jpeg"
       ],
       "description": "New Japanese Dina ！！！\n Dina 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 1pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 42,
@@ -438,7 +444,8 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -511,9 +518,7 @@ const CMS_DATA = {
         "images/people/50/1795590651871-1104.jpeg"
       ],
       "description": "30min - $220 45min - $300 60min - $350\n8:00pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 51,
@@ -525,7 +530,10 @@ const CMS_DATA = {
         "images/people/51/1795745301372-1112.jpeg"
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     }
   ],
   "introText": {
