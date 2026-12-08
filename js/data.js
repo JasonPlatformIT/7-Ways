@@ -532,6 +532,21 @@ const CMS_DATA = {
       "available": [
         "today"
       ]
+    },
+    {
+      "id": 52,
+      "name": "Effa",
+      "slug": "effa",
+      "nationality": "Vietnam",
+      "photo": "images/people/52/1796728148685-1196_1796727084.jpeg",
+      "photos": [
+        "images/people/52/1796728148685-1196_1796727084.jpeg"
+      ],
+      "description": "New  Vietnam girl Effa ！！！pretty girl！\nEffa 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     }
   ],
   "introText": {
