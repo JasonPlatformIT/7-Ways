@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-11",
+  "scheduleDate": "2026-12-13",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -136,7 +136,10 @@ const CMS_DATA = {
         "images/people/13/1795764894020-1127.jpeg"
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 15,
@@ -274,10 +277,7 @@ const CMS_DATA = {
         "images/people/30/1792999418224-532.jpeg"
       ],
       "description": "Kiana current  profile lists her as 24 years old and Australian and dress size 8. Reception keeps these details current and can answer practical questions about your visit.\n 8pm – 4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 31,
@@ -389,9 +389,7 @@ const CMS_DATA = {
         "images/people/40/1794621453550-868.jpeg"
       ],
       "description": "New Chinese Amy ！！！\n Amy 27year 155cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 9.30pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 41,
@@ -427,9 +425,7 @@ const CMS_DATA = {
         "images/people/43/1794991353551-988.jpeg"
       ],
       "description": "Rate: 30min - $220 45min - $300 1 hour - $350",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 44,
@@ -468,7 +464,10 @@ const CMS_DATA = {
         "images/people/46/1795048958350-1013.jpeg"
       ],
       "description": "30min - $200 45min - $280 60min - $330",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 47,
@@ -540,9 +539,7 @@ const CMS_DATA = {
         "images/people/52/1796728148685-1196_1796727084.jpeg"
       ],
       "description": "New  Vietnam girl Effa ！！！pretty girl！\nEffa 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 53,
@@ -554,10 +551,7 @@ const CMS_DATA = {
         "images/people/53/1796890609803-1233_1796888000.jpeg"
       ],
       "description": "New  Chinese girl Coffee！！！pretty and sexy girl！！\nCoffee 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     }
   ],
   "introText": {
