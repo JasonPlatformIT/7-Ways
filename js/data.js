@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-14",
+  "scheduleDate": "2026-12-15",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -113,8 +113,8 @@ const CMS_DATA = {
       ],
       "description": "Celine's current venue profile lists her as 24 years old and Filipino , with a listed height of 163 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.\n7pm – 11pm",
       "available": [
-        "tomorrow",
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -341,9 +341,7 @@ const CMS_DATA = {
         "images/people/37/1796260333116-1153_1796182464.jpeg"
       ],
       "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 36,
@@ -466,9 +464,7 @@ const CMS_DATA = {
         "images/people/46/1795048958350-1013.jpeg"
       ],
       "description": "30min - $200 45min - $280 60min - $330",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 47,
@@ -516,7 +512,10 @@ const CMS_DATA = {
         "images/people/50/1795590651871-1104.jpeg"
       ],
       "description": "30min - $220 45min - $300 60min - $350\n8:00pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 51,
@@ -565,8 +564,7 @@ const CMS_DATA = {
       ],
       "description": "30mins 220 45mins 300 1hour 350\n7pm-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     }
   ],
