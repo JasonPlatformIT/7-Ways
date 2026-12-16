@@ -38,21 +38,6 @@ const CMS_DATA = {
       "available": []
     },
     {
-      "id": 2,
-      "name": "SPRING PROMOTION",
-      "slug": "spring-promotion",
-      "nationality": "ASIAN GIRLS",
-      "photo": "images/people/2/1793930509996-744.jpeg",
-      "photos": [
-        "images/people/2/1793930509996-744.jpeg"
-      ],
-      "description": "SPRING PROMOTION $145 for 30 mins FULL SERVICE!!",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
-    },
-    {
       "id": 4,
       "name": "Aaliyah",
       "slug": "aaliyah",
