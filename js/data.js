@@ -122,7 +122,8 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -322,7 +323,8 @@ const CMS_DATA = {
       ],
       "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -407,7 +409,10 @@ const CMS_DATA = {
         "images/people/43/1794991353551-988.jpeg"
       ],
       "description": "Rate: 30min - $220 45min - $300 1 hour - $350",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 44,
@@ -420,7 +425,8 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -506,7 +512,8 @@ const CMS_DATA = {
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
