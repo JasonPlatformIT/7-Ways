@@ -13,6 +13,21 @@ const CMS_DATA = {
   },
   "people": [
     {
+      "id": 55,
+      "name": "AAAA",
+      "slug": "aaaa",
+      "nationality": "Unknown",
+      "photo": "images/people/55/1797434281158-1282_1797329409.jpeg",
+      "photos": [
+        "images/people/55/1797434281158-1282_1797329409.jpeg"
+      ],
+      "description": "",
+      "available": [
+        "today",
+        "tomorrow"
+      ]
+    },
+    {
       "id": 1,
       "name": "Ivana (NEW)",
       "photos": [
@@ -547,18 +562,6 @@ const CMS_DATA = {
         "images/people/54/1797211532547-1276_1797211020.jpeg"
       ],
       "description": "30mins 220 45mins 300 1hour 350\n7pm-4am",
-      "available": []
-    },
-    {
-      "id": 55,
-      "name": "AAAA",
-      "slug": "aaaa",
-      "nationality": "Unknown",
-      "photo": "images/people/55/1797434281158-1282_1797329409.jpeg",
-      "photos": [
-        "images/people/55/1797434281158-1282_1797329409.jpeg"
-      ],
-      "description": "",
       "available": []
     }
   ],
