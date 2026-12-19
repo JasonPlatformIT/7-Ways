@@ -13,21 +13,6 @@ const CMS_DATA = {
   },
   "people": [
     {
-      "id": 55,
-      "name": "AAAA",
-      "slug": "aaaa",
-      "nationality": "Unknown",
-      "photo": "images/people/55/1797434281158-1282_1797329409.jpeg",
-      "photos": [
-        "images/people/55/1797434281158-1282_1797329409.jpeg"
-      ],
-      "description": "",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
-    },
-    {
       "id": 1,
       "name": "Ivana (NEW)",
       "photos": [
@@ -62,7 +47,10 @@ const CMS_DATA = {
         "images/people/4/1787738558264-aaliyah-1.jpg"
       ],
       "description": "All new girl (IRAN Aaliyah)\n156cm. Natural Busty C. 61kg . \nNice Curvy Sexy . Round nice Bum!!\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. 1 hour$330",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 5,
@@ -111,7 +99,7 @@ const CMS_DATA = {
       "photos": [
         "images/people/11/1791620681285-261.jpeg"
       ],
-      "description": "Celine's current venue profile lists her as 24 years old and Filipino , with a listed height of 163 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.\n12pm – 5pm",
+      "description": "Celine's current venue profile lists her as 24 years old and Filipino , with a listed height of 163 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.\n7pm – 11pm",
       "available": [
         "today",
         "tomorrow"
@@ -140,7 +128,8 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -214,7 +203,10 @@ const CMS_DATA = {
         "images/people/22/1792687909688-476.jpeg"
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 23,
@@ -337,9 +329,7 @@ const CMS_DATA = {
         "images/people/37/1797566330496-871_1797566244.jpeg"
       ],
       "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 36,
@@ -423,9 +413,7 @@ const CMS_DATA = {
         "images/people/43/1794991353551-988.jpeg"
       ],
       "description": "Rate: 30min - $220 45min - $300 1 hour - $350",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 44,
@@ -525,7 +513,8 @@ const CMS_DATA = {
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -562,6 +551,18 @@ const CMS_DATA = {
         "images/people/54/1797211532547-1276_1797211020.jpeg"
       ],
       "description": "30mins 220 45mins 300 1hour 350\n7pm-4am",
+      "available": []
+    },
+    {
+      "id": 55,
+      "name": "AAAA",
+      "slug": "aaaa",
+      "nationality": "Unknown",
+      "photo": "images/people/55/1797434281158-1282_1797329409.jpeg",
+      "photos": [
+        "images/people/55/1797434281158-1282_1797329409.jpeg"
+      ],
+      "description": "",
       "available": []
     }
   ],
