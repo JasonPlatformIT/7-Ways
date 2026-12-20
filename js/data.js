@@ -565,7 +565,25 @@ const CMS_DATA = {
         "images/people/55/1797434281158-1282_1797329409.jpeg"
       ],
       "description": "",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Naomi",
+      "slug": "naomi",
+      "nationality": "African",
+      "photo": "images/people/56/1797746441217-1299_1797738000.jpeg",
+      "photos": [
+        "images/people/56/1797746441217-1299_1797738000.jpeg"
+      ],
+      "description": "Meet Naomi aka bj queen one of Sydney’s most gorgeous, captivating African beauties. Naturally charismatic, confident and full of personality, she has a way of making every encounter feel special. With her warm energy, playful charm and irresistible presence, Naomi is truly one of a kind.",
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     }
   ],
   "introText": {
