@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-19",
+  "scheduleDate": "2026-12-20",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -48,8 +48,7 @@ const CMS_DATA = {
       ],
       "description": "All new girl (IRAN Aaliyah)\n156cm. Natural Busty C. 61kg . \nNice Curvy Sexy . Round nice Bum!!\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. 1 hour$330",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -101,8 +100,7 @@ const CMS_DATA = {
       ],
       "description": "Celine's current venue profile lists her as 24 years old and Filipino , with a listed height of 163 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.\n7pm – 11pm",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -377,7 +375,9 @@ const CMS_DATA = {
         "images/people/40/1794621453550-868.jpeg"
       ],
       "description": "New Chinese Amy ！！！\n Amy 27year 155cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 9.30pm-4am",
-      "available": []
+      "available": [
+        "today"
+      ]
     },
     {
       "id": 41,
@@ -426,8 +426,7 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -551,7 +550,10 @@ const CMS_DATA = {
         "images/people/54/1797211532547-1276_1797211020.jpeg"
       ],
       "description": "30mins 220 45mins 300 1hour 350\n7pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 55,
