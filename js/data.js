@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-21",
+  "scheduleDate": "2026-12-22",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -122,7 +122,8 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -196,9 +197,7 @@ const CMS_DATA = {
         "images/people/22/1792687909688-476.jpeg"
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 23,
@@ -519,7 +518,10 @@ const CMS_DATA = {
         "images/people/52/1796728148685-1196_1796727084.jpeg"
       ],
       "description": "New  Vietnam girl Effa ！！！pretty girl！\nEffa 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 11am-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 53,
@@ -543,9 +545,7 @@ const CMS_DATA = {
         "images/people/54/1797211532547-1276_1797211020.jpeg"
       ],
       "description": "30mins 220 45mins 300 1hour 350\n7pm-4am",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 55,
@@ -572,10 +572,7 @@ const CMS_DATA = {
         "images/people/56/1797746441217-1299_1797738000.jpeg"
       ],
       "description": "Meet Naomi aka bj queen one of Sydney’s most gorgeous, captivating African beauties. Naturally charismatic, confident and full of personality, she has a way of making every encounter feel special. With her warm energy, playful charm and irresistible presence, Naomi is truly one of a kind.",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     }
   ],
   "introText": {
