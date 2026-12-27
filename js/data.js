@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-26",
+  "scheduleDate": "2026-12-27",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -198,8 +198,8 @@ const CMS_DATA = {
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
       "available": [
-        "tomorrow",
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -323,7 +323,10 @@ const CMS_DATA = {
         "images/people/37/1797566330496-871_1797566244.jpeg"
       ],
       "description": "Stella from Singapore, 23 years old. She has a voluptuous figure with natural DD-cup breasts and skin as smooth as milk. Gentle, sweet, and patient, she also has an open-minded attitude—simply irresistible.\nTop-tier massage skills.\nFull-service: Showering together, natural oral, and protected intercourse.\n30 minutes: $200 | 45 minutes: $280 | 1 hour: $330.\nAvailable today from 12:00am to 4:00 AM",
-      "available": []
+      "available": [
+        "tomorrow",
+        "today"
+      ]
     },
     {
       "id": 36,
@@ -420,8 +423,8 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
       "available": [
-        "tomorrow",
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -458,7 +461,10 @@ const CMS_DATA = {
         "images/people/47/1795049018108-1011.jpeg"
       ],
       "description": "30min - $200 45min - $280 60min - $330",
-      "available": []
+      "available": [
+        "tomorrow",
+        "today"
+      ]
     },
     {
       "id": 48,
