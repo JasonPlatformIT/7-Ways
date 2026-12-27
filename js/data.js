@@ -579,6 +579,21 @@ const CMS_DATA = {
       ],
       "description": "Meet Naomi aka bj queen one of Sydney’s most gorgeous, captivating African beauties. Naturally charismatic, confident and full of personality, she has a way of making every encounter feel special. With her warm energy, playful charm and irresistible presence, Naomi is truly one of a kind.",
       "available": []
+    },
+    {
+      "id": 57,
+      "name": "Kendall",
+      "slug": "kendall",
+      "nationality": "Thai Australian",
+      "photo": "images/people/57/1798356070330-1368_1798339588.jpeg",
+      "photos": [
+        "images/people/57/1798356070330-1368_1798339588.jpeg"
+      ],
+      "description": "Kendall's current venue profile lists her as 24 years old and Thai Australian, with a listed height of 175 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.",
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     }
   ],
   "introText": {
