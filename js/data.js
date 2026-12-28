@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-28",
+  "scheduleDate": "2026-12-29",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -122,7 +122,8 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -197,7 +198,8 @@ const CMS_DATA = {
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -418,7 +420,8 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -455,9 +458,7 @@ const CMS_DATA = {
         "images/people/47/1795049018108-1011.jpeg"
       ],
       "description": "30min - $200 45min - $280 60min - $330",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 48,
@@ -506,7 +507,8 @@ const CMS_DATA = {
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 5am-4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -556,6 +558,7 @@ const CMS_DATA = {
       ],
       "description": "",
       "available": [
+        "tomorrow",
         "today"
       ]
     },
@@ -581,9 +584,7 @@ const CMS_DATA = {
         "images/people/57/1798356070330-1368_1798339588.jpeg"
       ],
       "description": "Kendall's current venue profile lists her as 24 years old and Thai Australian, with a listed height of 175 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.",
-      "available": [
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 58,
@@ -596,8 +597,7 @@ const CMS_DATA = {
       ],
       "description": "30min - $220 45min - $300 60min - $350 new to the industry... very bubbly... energetic,",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     }
   ],
