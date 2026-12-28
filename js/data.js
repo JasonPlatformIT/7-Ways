@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-27",
+  "scheduleDate": "2026-12-28",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -198,8 +198,7 @@ const CMS_DATA = {
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -413,7 +412,7 @@ const CMS_DATA = {
       "id": 44,
       "name": "Linda",
       "slug": "linda",
-      "nationality": "China",
+      "nationality": "Vietnam",
       "photo": "images/people/44/1794992414466-986.jpeg",
       "photos": [
         "images/people/44/1794992414466-986.jpeg"
@@ -459,7 +458,6 @@ const CMS_DATA = {
       ],
       "description": "30min - $200 45min - $280 60min - $330",
       "available": [
-        "tomorrow",
         "today"
       ]
     },
