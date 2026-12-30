@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-29",
+  "scheduleDate": "2026-12-30",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -122,8 +122,7 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -198,8 +197,7 @@ const CMS_DATA = {
       ],
       "description": "New Chinese Mature and sexy  girl Fifi ！！！\n30yer. 162cm. 50kg . Busty C+ . She’s new to the industry\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 7pm-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -420,8 +418,7 @@ const CMS_DATA = {
       ],
       "description": "New  Vietnam girl ！！！\nLinda 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -507,8 +504,7 @@ const CMS_DATA = {
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 5am-4am",
       "available": [
-        "today",
-        "tomorrow"
+        "today"
       ]
     },
     {
@@ -558,7 +554,6 @@ const CMS_DATA = {
       ],
       "description": "",
       "available": [
-        "tomorrow",
         "today"
       ]
     },
@@ -571,8 +566,11 @@ const CMS_DATA = {
       "photos": [
         "images/people/56/1797746441217-1299_1797738000.jpeg"
       ],
-      "description": "Meet Naomi aka bj queen one of Sydney’s most gorgeous, captivating African beauties. Naturally charismatic, confident and full of personality, she has a way of making every encounter feel special. With her warm energy, playful charm and irresistible presence, Naomi is truly one of a kind.",
-      "available": []
+      "description": "Meet Naomi aka bj queen one of Sydney’s most gorgeous, captivating African beauties. Naturally charismatic, confident and full of personality, she has a way of making every encounter feel special. With her warm energy, playful charm and irresistible presence, Naomi is truly one of a kind.\n1pm-4am",
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 57,
@@ -584,7 +582,10 @@ const CMS_DATA = {
         "images/people/57/1798356070330-1368_1798339588.jpeg"
       ],
       "description": "Kendall's current venue profile lists her as 24 years old and Thai Australian, with a listed height of 175 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.",
-      "available": []
+      "available": [
+        "tomorrow",
+        "today"
+      ]
     },
     {
       "id": 58,
@@ -596,9 +597,7 @@ const CMS_DATA = {
         "images/people/58/1798422195296-img_0942.jpeg"
       ],
       "description": "30min - $220 45min - $300 60min - $350 new to the industry... very bubbly... energetic,",
-      "available": [
-        "today"
-      ]
+      "available": []
     }
   ],
   "introText": {
