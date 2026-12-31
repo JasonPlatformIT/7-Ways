@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2026-12-30",
+  "scheduleDate": "2027-01-01",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -122,7 +122,8 @@ const CMS_DATA = {
       ],
       "description": "Emily's current venue profile lists her as 32 years old and Filipino , with a listed height of 163 and dress size 14. Reception keeps these details current and can answer practical questions about your visit.\n· 12pm – 4am",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -382,7 +383,10 @@ const CMS_DATA = {
         "images/people/41/1794833359424-911.jpeg"
       ],
       "description": "New Japanese Dina ！！！\n Dina 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 1pm-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 42,
@@ -520,7 +524,10 @@ const CMS_DATA = {
         "images/people/52/1796728148685-1196_1796727084.jpeg"
       ],
       "description": "New  Vietnam girl Effa ！！！pretty girl！\nEffa 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 53,
@@ -557,7 +564,8 @@ const CMS_DATA = {
       ],
       "description": "",
       "available": [
-        "today"
+        "today",
+        "tomorrow"
       ]
     },
     {
@@ -585,10 +593,7 @@ const CMS_DATA = {
         "images/people/57/1798356070330-1368_1798339588.jpeg"
       ],
       "description": "Kendall's current venue profile lists her as 24 years old and Thai Australian, with a listed height of 175 and dress size 6. Reception keeps these details current and can answer practical questions about your visit.",
-      "available": [
-        "tomorrow",
-        "today"
-      ]
+      "available": []
     },
     {
       "id": 58,
