@@ -4,7 +4,7 @@
 
 const CMS_DATA = {
   "workerUrl": "https://7ways-cms-publish.jason-52c.workers.dev",
-  "scheduleDate": "2027-01-01",
+  "scheduleDate": "2027-01-03",
   "format": {
     "bodyColor": "#fafafa",
     "bodySize": "16px",
@@ -136,7 +136,10 @@ const CMS_DATA = {
         "images/people/15/1791711687201-274.jpeg"
       ],
       "description": "Anna's current venue profile lists her as 27 years old and Australian and dress size 8. Reception keeps these details current and can answer practical questions about your visit.\n 6pm – 4am",
-      "available": []
+      "available": [
+        "today",
+        "tomorrow"
+      ]
     },
     {
       "id": 17,
@@ -383,10 +386,7 @@ const CMS_DATA = {
         "images/people/41/1794833359424-911.jpeg"
       ],
       "description": "New Japanese Dina ！！！\n Dina 25year 160cm ，silm sexy body with DD cup bust\nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 1pm-4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 42,
@@ -509,10 +509,7 @@ const CMS_DATA = {
         "images/people/51/1795745301372-1112.jpeg"
       ],
       "description": "New  Nepalese girl ！！！\nDolly 28year 160cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 5am-4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 52,
@@ -524,10 +521,7 @@ const CMS_DATA = {
         "images/people/52/1796728148685-1196_1796727084.jpeg"
       ],
       "description": "New  Vietnam girl Effa ！！！pretty girl！\nEffa 28year 162cm \nFull service : Shower together . Natural Bj . Kissing. Condom Sex!!\n💵30mins $200. 45mins$280. \n💵1 hour$330\nToday 12am-4am",
-      "available": [
-        "today",
-        "tomorrow"
-      ]
+      "available": []
     },
     {
       "id": 53,
